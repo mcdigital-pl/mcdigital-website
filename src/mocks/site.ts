@@ -4,7 +4,7 @@ export const siteInfo = {
   shortDescription:
     "Niezależne studio projektowania i tworzenia stron internetowych. Design, technologia i praktyczne podejście do biznesu.",
   ownerName: "Maksym Chepurnyi",
-  email: "mcdigital.main@gmail.com",
+  email: "contact@mcdigital.pl",
   phone: "+48 798 908 169",
   phoneHref: "+48798908169",
   linkedin: "https://www.linkedin.com/in/maksym--chepurnyi/",
