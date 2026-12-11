@@ -2,6 +2,9 @@ import type { RouteObject } from "react-router-dom";
 import NotFound from "@/pages/NotFound";
 import Home from "@/pages/home/page";
 import ServicesPage from "@/pages/uslugi/page";
+import LawFirmsPage from "@/pages/uslugi/kancelarie/page";
+import BeautySalonsPage from "@/pages/uslugi/salon-kosmetyczny/page";
+import AutoWorkshopsPage from "@/pages/uslugi/warsztat-samochodowy/page";
 import PortfolioPage from "@/pages/portfolio/page";
 import ProjectDetailPage from "@/pages/portfolio/detail/page";
 import AboutPage from "@/pages/o-mnie/page";
@@ -16,6 +19,18 @@ const routes: RouteObject[] = [
   {
     path: "/uslugi",
     element: <ServicesPage />,
+  },
+  {
+    path: "/uslugi/strony-internetowe-dla-kancelarii",
+    element: <LawFirmsPage />,
+  },
+  {
+    path: "/uslugi/strony-internetowe-dla-salonow-kosmetycznych",
+    element: <BeautySalonsPage />,
+  },
+  {
+    path: "/uslugi/strony-internetowe-dla-warsztatow-samochodowych",
+    element: <AutoWorkshopsPage />,
   },
   {
     path: "/portfolio",

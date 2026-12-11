@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import SiteLayout from "@/components/feature/SiteLayout";
 import PageHero from "@/components/feature/PageHero";
 import Reveal from "@/components/base/Reveal";
@@ -5,6 +6,24 @@ import ContactCtaSection from "@/pages/home/components/ContactCtaSection";
 import ServiceBlock from "@/pages/uslugi/components/ServiceBlock";
 import useDocumentMeta from "@/hooks/useDocumentMeta";
 import { services, quoteNote } from "@/mocks/services";
+
+const industryPages = [
+  {
+    title: "Kancelarie prawne",
+    description: "Strony budujące zaufanie i porządkujące specjalizacje kancelarii.",
+    path: "/uslugi/strony-internetowe-dla-kancelarii",
+  },
+  {
+    title: "Salony kosmetyczne",
+    description: "Estetyczne strony z cennikiem, galerią i rezerwacjami online.",
+    path: "/uslugi/strony-internetowe-dla-salonow-kosmetycznych",
+  },
+  {
+    title: "Warsztaty samochodowe",
+    description: "Konkretne strony z usługami, kontaktem i lokalizacją serwisu.",
+    path: "/uslugi/strony-internetowe-dla-warsztatow-samochodowych",
+  },
+];
 
 export default function ServicesPage() {
   useDocumentMeta({
@@ -47,6 +66,45 @@ export default function ServicesPage() {
           <ServiceBlock key={service.slug} service={service} />
         ))}
       </div>
+
+      <section className="border-b border-background-200/60 bg-background-50">
+        <div className="mx-auto w-full max-w-page px-5 py-16 md:px-8 lg:py-20">
+          <Reveal>
+            <div className="flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.22em] text-foreground-500">
+              <span className="h-px w-8 bg-background-400/60" />
+              Branże
+            </div>
+            <h2 className="mt-5 max-w-lg font-heading text-[24px] font-semibold leading-snug tracking-[-0.03em] text-foreground-950 sm:text-[30px]">
+              Strony dopasowane do specyfiki branży
+            </h2>
+            <p className="mt-4 max-w-xl text-[13.5px] leading-relaxed text-foreground-600">
+              Sprawdź, jak wygląda współpraca i zakres strony dla wybranych typów
+              działalności.
+            </p>
+          </Reveal>
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {industryPages.map((item, index) => (
+              <Reveal key={item.path} delay={index * 70}>
+                <Link
+                  to={item.path}
+                  className="group flex h-full flex-col rounded-lg border border-background-200/70 bg-background-100/50 p-5 transition-colors duration-300 hover:border-primary-400/50"
+                >
+                  <span className="font-heading text-[16px] font-semibold text-foreground-950">
+                    {item.title}
+                  </span>
+                  <span className="mt-2 flex-1 text-[13px] leading-relaxed text-foreground-600">
+                    {item.description}
+                  </span>
+                  <span className="mt-4 inline-flex items-center gap-2 font-label text-[11px] uppercase tracking-[0.14em] text-primary-400">
+                    Zobacz stronę branżową
+                    <i aria-hidden="true" className="ri-arrow-right-line text-[13px]" />
+                  </span>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="border-b border-background-200/60 bg-background-100/50">
         <div className="mx-auto w-full max-w-page px-5 py-16 md:px-8 lg:py-20">

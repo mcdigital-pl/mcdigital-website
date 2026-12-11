@@ -1,9 +1,20 @@
-export const industries = [
+export type Industry = {
+  slug: string;
+  title: string;
+  description: string;
+  landingPath?: string;
+  icon: string;
+  meta: string;
+  image: string;
+};
+
+export const industries: Industry[] = [
   {
     slug: "kancelarie",
     title: "Kancelarie i prawnicy",
     description:
       "Profesjonalne strony budujące zaufanie i prezentujące zakres usług prawnych.",
+    landingPath: "/uslugi/strony-internetowe-dla-kancelarii",
     icon: "ri-scales-3-line",
     meta: "Zaufanie · klarowność · dyskrecja",
     image:
@@ -14,6 +25,7 @@ export const industries = [
     title: "Salony beauty i barber shopy",
     description:
       "Estetyczne strony, które pokazują charakter marki i ułatwiają kontakt oraz rezerwacje.",
+    landingPath: "/uslugi/strony-internetowe-dla-salonow-kosmetycznych",
     icon: "ri-scissors-2-line",
     meta: "Estetyka · atmosfera · rezerwacje",
     image:
@@ -24,6 +36,7 @@ export const industries = [
     title: "Warsztaty samochodowe",
     description:
       "Przejrzyste prezentacje usług, cenników, lokalizacji i formularzy kontaktowych.",
+    landingPath: "/uslugi/strony-internetowe-dla-warsztatow-samochodowych",
     icon: "ri-tools-line",
     meta: "Konkret · lokalizacja · zaufanie",
     image:

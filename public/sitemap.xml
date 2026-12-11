@@ -11,6 +11,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mcdigital.pl/uslugi/strony-internetowe-dla-kancelarii</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcdigital.pl/uslugi/strony-internetowe-dla-salonow-kosmetycznych</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcdigital.pl/uslugi/strony-internetowe-dla-warsztatow-samochodowych</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mcdigital.pl/portfolio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

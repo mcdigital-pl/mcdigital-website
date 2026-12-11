@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Reveal from "@/components/base/Reveal";
 import SectionHeading from "@/components/base/SectionHeading";
 import { industries } from "@/mocks/industries";
@@ -15,13 +16,14 @@ export default function IndustriesSection() {
         </Reveal>
 
         <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-5">
-          {industries.map((industry, index) => (
-            <Reveal key={industry.slug} delay={index * 70}>
+          {industries.map((industry, index) => {
+            const card = (
               <article className="group relative h-full overflow-hidden rounded-lg border border-background-200/70 bg-background-50">
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <img
                     src={industry.image}
                     alt={`Wizualizacja kierunku projektowego dla branży: ${industry.title}`}
+                    loading="lazy"
                     className="h-full w-full object-cover object-top transition-transform duration-700 ease-smooth group-hover:scale-[1.05]"
                   />
                   <div
@@ -44,8 +46,24 @@ export default function IndustriesSection() {
                   </p>
                 </div>
               </article>
-            </Reveal>
-          ))}
+            );
+
+            return (
+              <Reveal key={industry.slug} delay={index * 70}>
+                {industry.landingPath ? (
+                  <Link
+                    to={industry.landingPath}
+                    className="block h-full rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-400"
+                    aria-label={`${industry.title} — zobacz ofertę stron internetowych`}
+                  >
+                    {card}
+                  </Link>
+                ) : (
+                  card
+                )}
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>
