@@ -11,12 +11,7 @@ import AboutSection from "@/pages/home/components/AboutSection";
 import ContactCtaSection from "@/pages/home/components/ContactCtaSection";
 
 export default function Home() {
-  useDocumentMeta({
-    title: "MCDigital — Strony internetowe dla firm | Niezależne studio digital",
-    description:
-      "Projektuję i tworzę nowoczesne strony internetowe dla małych i średnich firm. Landing pages, strony firmowe, custom web solutions, SEO i opieka techniczna.",
-    path: "/",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

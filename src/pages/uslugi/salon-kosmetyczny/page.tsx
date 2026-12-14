@@ -5,12 +5,7 @@ import ContactCtaSection from "@/pages/home/components/ContactCtaSection";
 import useDocumentMeta from "@/hooks/useDocumentMeta";
 
 export default function BeautySalonsPage() {
-  useDocumentMeta({
-    title: "Strony internetowe dla salonów kosmetycznych i beauty | MCDigital",
-    description:
-      "Nowoczesne strony internetowe dla salonów kosmetycznych, fryzjerskich i branży beauty. Prezentacja usług, cennik, galeria realizacji i rezerwacje online.",
-    path: "/uslugi/strony-internetowe-dla-salonow-kosmetycznych",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

@@ -27,6 +27,8 @@ export default function HeroVisual() {
             <img
               src="https://readdy.ai/api/search-image?query=Abstract%20premium%20dark%20website%20interface%20design%20with%20deep%20charcoal%20surface%2C%20soft%20blue%20light%20glow%2C%20minimal%20typographic%20layout%20blocks%2C%20subtle%20grid%20lines%2C%20elegant%20editorial%20composition%2C%20no%20readable%20text%2C%20high%20detail%2C%20soft%20studio%20lighting&width=1280&height=880&seq=mcd-hero-browser&orientation=landscape"
               alt="Podgląd nowoczesnego projektu strony internetowej w ciemnej, minimalistycznej stylistyce"
+              width={1280}
+              height={880}
               fetchPriority="high"
               className="h-full w-full object-cover object-top"
             />

@@ -26,12 +26,7 @@ const industryPages = [
 ];
 
 export default function ServicesPage() {
-  useDocumentMeta({
-    title: "Usługi — strony internetowe, landing pages, SEO | MCDigital",
-    description:
-      "Landing pages, strony firmowe, custom web solutions, SEO, integracje i opieka techniczna. Sprawdź zakres usług i dowiedz się, jak pracuję.",
-    path: "/uslugi",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

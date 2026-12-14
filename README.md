@@ -54,7 +54,8 @@ npm run test
 ## 🛠️ Scripts
 
 - `npm run dev` — Start Vite development server
-- `npm run build` — Build production bundle
+- `npm run build` — Build client bundle, prerender all public routes, and generate `sitemap.xml`
+- `npm run validate:seo` — Check prerendered HTML, metadata, JSON-LD, links, and sitemap
 - `npm run preview` — Locally preview production build
 - `npm run lint` — Run ESLint checks
 - `npm run type-check` — Run TypeScript compiler check (`tsc`)
@@ -62,6 +63,9 @@ npm run test
 
 ## 🚢 Deployment
 
-Optimized for deployment on Vercel, Netlify, or any static hosting service.
+Optimized for deployment on Vercel, Netlify, Cloudflare, or any static hosting service.
 
-- **Vercel / Netlify:** Import repository and configure build command: `npm run build`, output directory: `dist`.
+- **Vercel / Netlify / Cloudflare:** Build command: `npm run build`, output directory: `out`.
+- The build generates a static HTML file for every public route, e.g. `out/uslugi/index.html`.
+- Hosts must serve the generated directory index files and return `index.html` only for unknown routes.
+

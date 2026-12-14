@@ -32,12 +32,7 @@ const contactItems = [
 ];
 
 export default function ContactPage() {
-  useDocumentMeta({
-    title: "Kontakt — porozmawiajmy o Twoim projekcie | MCDigital",
-    description:
-      "Opowiedz mi o swojej firmie i celu strony internetowej. Odpowiem i wspólnie ustalimy najlepszy kierunek działania.",
-    path: "/kontakt",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

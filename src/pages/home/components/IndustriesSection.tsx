@@ -23,6 +23,8 @@ export default function IndustriesSection() {
                   <img
                     src={industry.image}
                     alt={`Wizualizacja kierunku projektowego dla branży: ${industry.title}`}
+                    width={900}
+                    height={700}
                     loading="lazy"
                     className="h-full w-full object-cover object-top transition-transform duration-700 ease-smooth group-hover:scale-[1.05]"
                   />

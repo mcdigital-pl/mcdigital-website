@@ -51,12 +51,7 @@ const placeholders = [
 ];
 
 export default function AboutPage() {
-  useDocumentMeta({
-    title: "O mnie — niezależne studio digital | MCDigital",
-    description:
-      "MCDigital to niezależne studio tworzenia stron internetowych. Bezpośrednia współpraca, jasny zakres prac i połączenie designu z technologią.",
-    path: "/o-mnie",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

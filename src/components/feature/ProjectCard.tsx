@@ -14,6 +14,8 @@ export default function ProjectCard({ project, priority = false }: ProjectCardPr
           <img
             src={project.coverImage}
             alt={`${project.name} — projekt koncepcyjny strony dla branży ${project.industry.toLowerCase()}`}
+            width={1200}
+            height={900}
             loading={priority ? "eager" : "lazy"}
             className="h-full w-full object-cover object-top transition-transform duration-700 ease-smooth group-hover:scale-[1.04]"
           />

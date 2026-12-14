@@ -5,12 +5,7 @@ import ContactCtaSection from "@/pages/home/components/ContactCtaSection";
 import useDocumentMeta from "@/hooks/useDocumentMeta";
 
 export default function AutoWorkshopsPage() {
-  useDocumentMeta({
-    title: "Strony internetowe dla warsztatów samochodowych | MCDigital",
-    description:
-      "Profesjonalne strony internetowe dla warsztatów samochodowych, mechaników i serwisów auto. Prezentacja usług, formularze wyceny i kontakt lokalny.",
-    path: "/uslugi/strony-internetowe-dla-warsztatow-samochodowych",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

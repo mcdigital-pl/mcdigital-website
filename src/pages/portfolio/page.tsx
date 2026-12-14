@@ -7,12 +7,7 @@ import useDocumentMeta from "@/hooks/useDocumentMeta";
 import { projects } from "@/mocks/projects";
 
 export default function PortfolioPage() {
-  useDocumentMeta({
-    title: "Portfolio — projekty koncepcyjne stron | MCDigital",
-    description:
-      "Projekty koncepcyjne stron internetowych dla kancelarii prawnej, salonu beauty i warsztatu samochodowego. Zobacz kierunek wizualny i zakres prac.",
-    path: "/portfolio",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

@@ -12,15 +12,7 @@ export default function ProjectDetailPage() {
   const project = index >= 0 ? projects[index] : undefined;
   const nextProject = projects[(index + 1) % projects.length];
 
-  useDocumentMeta({
-    title: project
-      ? `${project.name} — projekt koncepcyjny | MCDigital`
-      : "Projekt nie znaleziony | MCDigital",
-    description: project
-      ? project.shortDescription
-      : "Wybrany projekt nie został znaleziony.",
-    path: project ? `/portfolio/${project.slug}` : "/portfolio",
-  });
+  useDocumentMeta();
 
   if (!project) {
     return (
@@ -125,6 +117,9 @@ export default function ProjectDetailPage() {
             <img
               src={project.desktopPreview}
               alt={`${project.name} — podgląd układu strony na komputerze`}
+              width={1400}
+              height={900}
+              fetchPriority="high"
               className="h-full w-full object-cover object-top"
             />
           </div>
@@ -292,6 +287,8 @@ export default function ProjectDetailPage() {
                   <img
                     src={project.desktopPreview}
                     alt={`${project.name} — widok desktopowy strony`}
+                    width={1400}
+                    height={900}
                     loading="lazy"
                     className="h-full w-full object-cover object-top"
                   />
@@ -308,6 +305,8 @@ export default function ProjectDetailPage() {
                   <img
                     src={project.mobilePreview}
                     alt={`${project.name} — widok mobilny strony`}
+                    width={700}
+                    height={1400}
                     loading="lazy"
                     className="h-full w-full object-cover object-top"
                   />

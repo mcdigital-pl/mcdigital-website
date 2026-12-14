@@ -34,3 +34,6 @@ jobs:
 
       - name: Build Production Bundle
         run: npm run build
+
+      - name: Validate SEO Output
+        run: npm run validate:seo

@@ -78,12 +78,7 @@ const sections = [
 ];
 
 export default function PrivacyPage() {
-  useDocumentMeta({
-    title: "Polityka prywatności | MCDigital",
-    description:
-      "Zasady przetwarzania danych osobowych i wykorzystania plików cookies w serwisie MCDigital.",
-    path: "/polityka-prywatnosci",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

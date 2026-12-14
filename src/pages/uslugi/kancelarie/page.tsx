@@ -5,12 +5,7 @@ import ContactCtaSection from "@/pages/home/components/ContactCtaSection";
 import useDocumentMeta from "@/hooks/useDocumentMeta";
 
 export default function LawFirmsPage() {
-  useDocumentMeta({
-    title: "Strony internetowe dla kancelarii prawnych | MCDigital",
-    description:
-      "Profesjonalne strony internetowe dla kancelarii prawnych i adwokatów. Nowoczesny design, prezentacja usług, RODO i bezpieczny kontakt z klientami w Katowicach i Polsce.",
-    path: "/uslugi/strony-internetowe-dla-kancelarii",
-  });
+  useDocumentMeta();
 
   return (
     <SiteLayout>

@@ -24,6 +24,8 @@ export default function ProjectRow({ project, index }: ProjectRowProps) {
             <img
               src={project.coverImage}
               alt={`${project.name} — podgląd projektu koncepcyjnego strony dla branży ${project.industry.toLowerCase()}`}
+              width={1200}
+              height={900}
               loading="lazy"
               className="h-full w-full object-cover object-top transition-transform duration-700 ease-smooth group-hover:scale-[1.04]"
             />
