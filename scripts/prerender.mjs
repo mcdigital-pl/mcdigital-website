@@ -100,7 +100,10 @@ async function run() {
   const sitemap = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    ...routes.map((route) => `  <url>\n    <loc>${SITE_URL}${route}</loc>\n  </url>`),
+    ...routes.map(
+      (route) =>
+        `  <url>\n    <loc>${SITE_URL}${route === "/" ? "/" : `${route}/`}</loc>\n  </url>`,
+    ),
     "</urlset>",
     "",
   ].join("\n");

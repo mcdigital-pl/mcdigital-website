@@ -67,5 +67,5 @@ Optimized for deployment on Vercel, Netlify, Cloudflare, or any static hosting s
 
 - **Vercel / Netlify / Cloudflare:** Build command: `npm run build`, output directory: `out`.
 - The build generates a static HTML file for every public route, e.g. `out/uslugi/index.html`.
-- Hosts must serve the generated directory index files and return `index.html` only for unknown routes.
+- Hosts must serve the generated directory index files (redirecting `/path` to `/path/`), and serve `out/404.html` with HTTP 404 for unknown routes.
 

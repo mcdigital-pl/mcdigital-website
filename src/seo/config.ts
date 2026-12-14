@@ -140,7 +140,9 @@ export function normalizePath(pathname: string): string {
 }
 
 export function absoluteUrl(path: string): string {
-  return `${SITE_URL}${path === "/" ? "/" : path}`;
+  const normalized = normalizePath(path);
+  if (normalized === "/") return `${SITE_URL}/`;
+  return `${SITE_URL}${normalized}/`;
 }
 
 function portfolioSeo(path: string): PageSeo | undefined {
